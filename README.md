@@ -1,6 +1,6 @@
 # Ciberman
 
-Source code for my personal landing page at [ciberman.com](https://ciberman.com). A tiny page listing my indie games.
+Source code for my personal landing page at [ciberman.net](https://ciberman.net). A tiny page listing my indie games.
 
 Built with Laravel 13, Blade components, and Tailwind CSS 4.
 
