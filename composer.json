@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "jhm-ciberman/ciberman-web",
     "type": "project",
-    "description": "Personal landing page at ciberman.com listing my indie games.",
+    "description": "Personal landing page at ciberman.net listing my indie games.",
     "license": "proprietary",
     "require": {
         "php": "^8.3",
